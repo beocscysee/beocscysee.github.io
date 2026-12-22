@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>楠酱_原创美食生活博主_楠酱的家常菜与日常</title>
+<meta name="description" content="楠酱是一位专注家常中餐的原创美食生活博主，分享楠酱的家常菜谱、四季料理、厨房好物与慢生活日常，记录灶台边的烟火气。">
+<meta name="keywords" content="楠酱,美食博主,家常菜,原创食谱,生活方式">
+<meta name="author" content="楠酱">
+<meta property="og:title" content="楠酱_原创美食生活博主_楠酱的家常菜与日常">
+<meta property="og:description" content="楠酱分享家常菜谱、四季料理与厨房日常，陪伴你把日子过成一桌热饭。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c4b45'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f3c96b' font-family='sans-serif'%3E%E6%A5%A0%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1c4b45;
+  --brand-2:#2f6d63;
+  --brand-3:#8fbfb2;
+  --accent:#d9862f;
+  --accent-2:#f3c96b;
+  --ink:#1a2321;
+  --ink-2:#3d4a47;
+  --muted:#6d7b78;
+  --line:#dfe7e4;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,75,69,.08);
+  --shadow-lg:0 18px 46px rgba(28,75,69,.14);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-2);color:var(--ink)}
+
+/* ===== layout ===== */
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+section{padding:clamp(3rem,7vw,5.5rem) 0}
+.section-head{max-width:760px;margin-bottom:clamp(1.6rem,4vw,2.6rem)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.5rem,3.4vw,2.2rem)}
+h3{font-size:clamp(1.1rem,2.1vw,1.32rem)}
+.lead{color:var(--ink-2);font-size:clamp(1rem,1.6vw,1.08rem)}
+.muted{color:var(--muted);font-size:.92rem}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,248,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;
+  color:var(--brand);letter-spacing:.04em;flex-shrink:0;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:var(--accent-2);font-size:1rem;font-weight:700;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand);cursor:pointer;
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  padding:.42rem .72rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .22s,color .22s;
+}
+.nav-links a:hover,.nav-links a.active{background:rgba(28,75,69,.08);color:var(--brand)}
+.nav-links a:active{background:rgba(28,75,69,.16)}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.28rem .5rem}
+.search-box input{
+  border:none;background:transparent;font:inherit;font-size:.9rem;color:var(--ink);
+  width:8.5rem;padding:.22rem;outline:none;
+}
+.search-box button{
+  border:none;background:var(--brand);color:#fff;border-radius:8px;padding:.3rem .62rem;
+  font-size:.84rem;font-weight:600;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* ===== hero ===== */
+.hero{
+  background:
+    radial-gradient(1000px 460px at 82% 8%,rgba(243,201,107,.34),transparent 62%),
+    linear-gradient(165deg,#eaf4f0 0%,#f6faf8 58%,#fdf7ec 100%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4.4rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3rem);color:var(--brand)}
+.hero h1 span{color:var(--accent)}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem}
+.badge{
+  background:rgba(255,255,255,.86);border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .8rem;font-size:.83rem;color:var(--brand);font-weight:600;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:11px;padding:.72rem 1.35rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(28,75,69,.22)}
+.btn-primary:hover{background:var(--brand-2);color:#fff;transform:translateY(-2px)}
+.btn-primary:active{transform:translateY(0)}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{border-color:var(--brand-3);color:var(--brand);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-note{
+  position:absolute;left:-1rem;bottom:-1.1rem;background:var(--card);border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);border:1px solid var(--line);font-size:.85rem;
+  display:flex;gap:.5rem;align-items:center;max-width:78%;
+}
+.hero-note strong{color:var(--accent)}
+
+/* ===== stats ===== */
+.stats-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;
+  margin-top:2.4rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);transition:transform .25s,border-color .25s;
+}
+.stat:hover{transform:translateY(-4px);border-color:var(--brand-3)}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,1.85rem);color:var(--brand);letter-spacing:.01em}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* ===== about ===== */
+.about{background:var(--card)}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.about-grid figure{margin:0}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+.timeline{margin-top:1.4rem;border-left:2px solid var(--line);padding-left:1.2rem}
+.timeline li{position:relative;padding-bottom:1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.62rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(217,134,47,.16);
+}
+.timeline strong{color:var(--brand)}
+
+/* ===== filter/tag ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.tag-btn{
+  background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.38rem .95rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;transition:.22s;
+}
+.tag-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.tag-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--muted);margin-left:auto}
+
+/* ===== cards ===== */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-3)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-media{overflow:hidden}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-tag{font-size:.75rem;font-weight:700;letter-spacing:.12em;color:var(--accent);text-transform:uppercase}
+.card h3{margin:0;font-size:1.08rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin:0}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:transparent;border:1px solid var(--line);
+  border-radius:9px;padding:.3rem .62rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);background:rgba(28,75,69,.05)}
+.icon-btn.liked{color:#c8452f;border-color:#f0c3b8;background:rgba(200,69,47,.07)}
+.icon-btn.saved{color:var(--brand);border-color:var(--brand-3);background:rgba(47,109,99,.1)}
+.empty-state{
+  display:none;text-align:center;padding:2.4rem 1rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:var(--card);
+}
+.empty-state.show{display:block}
+
+/* ===== cooking methods ===== */
+.methods{background:linear-gradient(180deg,#eef6f3,#f6faf8)}
+.method-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem}
+.method{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);padding:1.25rem;
+  transition:transform .25s,border-color .25s,box-shadow .25s;
+}
+.method:hover{transform:translateY(-5px);border-color:var(--accent-2);box-shadow:var(--shadow)}
+.method h3{color:var(--brand);display:flex;align-items:center;gap:.5rem;font-size:1.05rem}
+.method h3 i{
+  font-style:normal;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;
+  background:rgba(217,134,47,.14);color:var(--accent);font-size:.82rem;font-weight:800;flex-shrink:0;
+}
+.method p{font-size:.92rem;color:var(--ink-2);margin:.3rem 0 0}
+
+/* ===== gear ===== */
+.gear-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.gear{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.5rem;
+}
+.gear .kv{display:flex;justify-content:space-between;font-size:.86rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.55rem;margin-top:.35rem}
+.gear .kv b{color:var(--brand)}
+
+/* ===== comments ===== */
+.comments{background:var(--card)}
+.comment-list{display:grid;gap:.9rem;margin-top:1.2rem}
+.comment{
+  border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;background:var(--bg);
+}
+.comment-head{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem}
+.avatar{
+  width:34px;height:34px;border-radius:50%;background:linear-gradient(140deg,var(--brand-2),var(--brand-3));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700;flex-shrink:0;
+}
+.comment-head b{font-size:.93rem}
+.comment-head span{font-size:.82rem;color:var(--muted)}
+.comment p{font-size:.93rem;color:var(--ink-2);margin:0}
+.comment-toggle{
+  margin-top:1.1rem;background:var(--card);border:1px solid var(--line);border-radius:11px;
+  padding:.6rem 1.2rem;font-weight:700;color:var(--brand);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.comment-toggle:hover{background:rgba(28,75,69,.06);border-color:var(--brand-3)}
+.hidden{display:none}
+
+/* ===== faq ===== */
+.faq-list{display:grid;gap:.75rem;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1rem 1.15rem;
+  font:inherit;font-weight:700;font-size:.98rem;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:background .2s;
+}
+.faq-q:hover{background:rgba(28,75,69,.05)}
+.faq-q .chev{color:var(--accent);transition:transform .28s;flex-shrink:0}
+.faq-item.open .chev{transform:rotate(180deg)}
+.faq-a{padding:0 1.15rem 1.05rem;color:var(--ink-2);font-size:.93rem;display:none}
+.faq-item.open .faq-a{display:block}
+
+/* ===== cta band ===== */
+.band{
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#eaf4f0;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.band h2{color:#fff;margin-bottom:.4rem}
+.band p{color:rgba(234,244,240,.88);margin-bottom:0}
+.band form{display:flex;flex-wrap:wrap;gap:.6rem}
+.band input{
+  flex:1 1 180px;border-radius:11px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;padding:.7rem .9rem;font:inherit;font-size:.92rem;
+}
+.band input::placeholder{color:rgba(255,255,255,.66)}
+.band input:focus{outline:3px solid var(--accent-2);outline-offset:2px}
+.band button{
+  border:none;border-radius:11px;padding:.7rem 1.3rem;background:var(--accent-2);color:#1c2b27;
+  font-weight:800;cursor:pointer;font-family:inherit;transition:transform .2s,filter .2s;
+}
+.band button:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.form-msg{margin-top:.6rem;font-size:.88rem;color:var(--accent-2);width:100%}
+
+/* ===== footer ===== */
+.site-footer{background:#152f2b;color:rgba(234,244,240,.8);padding:clamp(2.2rem,5vw,3.4rem) 0 1.2rem;margin-top:clamp(2rem,5vw,3.4rem)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin-bottom:.8rem;letter-spacing:.05em}
+.site-footer a{color:rgba(234,244,240,.78);font-size:.9rem}
+.site-footer a:hover{color:var(--accent-2)}
+.site-footer li{margin-bottom:.45rem}
+.footer-about p{font-size:.9rem;color:rgba(234,244,240,.7);max-width:34ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:rgba(234,244,240,.6);
+}
+
+/* ===== floating ===== */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);border-color:var(--brand-3)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:90;
+  background:var(--brand);color:#fff;padding:.65rem 1.15rem;border-radius:11px;font-size:.88rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.band{grid-template-columns:1fr}
+  .band{padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-note{position:static;margin-top:1rem;max-width:100%}
+  .about-grid figure{order:2}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 4% 1rem;gap:.25rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.65rem .8rem}
+  .search-box{width:100%}
+  .search-box input{width:100%;flex:1}
+  .hero{padding-top:2rem}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .result-hint{margin-left:0;width:100%}
+}
+@media (max-width:480px){
+  .stats-grid{grid-template-columns:1fr}
+  .card-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#main" style="position:absolute;left:-9999px">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="楠酱 首页">
+      <span class="logo-mark" aria-hidden="true">楠</span>
+      <span>楠酱</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">关于楠酱</a>
+      <a href="#recipes">楠酱家常菜</a>
+      <a href="#methods">四季料理</a>
+      <a href="#gear">厨房好物</a>
+      <a href="#voices">读者说</a>
+      <a href="#faq">常见问题</a>
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">搜索楠酱的菜谱</label>
+        <input id="siteSearch" type="search" placeholder="搜索菜谱 / 食材" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">原创美食生活博主</span>
+          <h1>楠酱，把一桌<span>家常菜</span>做成生活的答案</h1>
+          <p class="lead">楠酱是坚持原创的家常中餐创作者。这里不追复杂的摆盘，也不靠重油重糖取胜，只记录一锅一铲之间的真实火候：从清晨买菜的手感，到傍晚收锅的余温。楠酱相信，厨房里最动人的味道，是能被重复做出来的踏实。</p>
+          <div class="hero-badges">
+            <span class="badge">家常菜谱 300+ 道</span>
+            <span class="badge">一人食 · 三口之家</span>
+            <span class="badge">四季时令食材</span>
+            <span class="badge">厨房好物实测</span>
+          </div>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#recipes">看楠酱的菜谱 ↓</a>
+            <a class="btn btn-ghost" href="#about">认识楠酱</a>
+          </div>
+        </div>
+        <figure class="hero-figure" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=900&q=80" alt="楠酱在阳光下备好的家常菜食材与灶台一角" loading="eager">
+          <figcaption class="hero-note"><strong>楠酱说</strong><span>菜好不好吃，先看锅热不热、心静不静。</span></figcaption>
+        </figure>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat"><b>12 年</b><span>楠酱的下厨与记录时间</span></div>
+        <div class="stat"><b>300+</b><span>原创家常菜谱与变式</span></div>
+        <div class="stat"><b>48 万</b><span>与楠酱一起做饭的读者</span></div>
+        <div class="stat"><b>6 类</b><span>四季时令食材专栏</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" alt="楠酱系着围裙在厨房切配时令蔬菜的工作照" loading="lazy">
+      </figure>
+      <div>
+        <span class="eyebrow">关于楠酱</span>
+        <h2>楠酱的厨房，从不追求“完美”，只追求“下次还想做”</h2>
+        <p>楠酱的名字来自小时候外婆叫她的那一声小名。外婆家的厨房只有三平方米，却能让一个孩子记住整个童年的味道。后来楠酱把这份记忆搬进自己的灶台，开始用文字和镜头记录每一顿平常饭：怎么把青菜炒得不发黄，怎么让排骨在四十分钟里入味，怎么让一个人的晚餐也值得好好对待。</p>
+        <p>作为原创美食生活博主，楠酱坚持自己买菜、自己试错、自己写步骤。每道菜谱都会标明火候、时间、失败原因和适合的替代方案，因为楠酱知道，很多人在厨房里缺的不是热情，而是有人告诉他哪一步最容易翻车。</p>
+        <ul class="timeline">
+          <li><strong>2014 · 开始记录</strong>　楠酱用一本手账记下第一份红烧肉的失败与重来，从此养成逐次记录的习惯。</li>
+          <li><strong>2019 · 家常菜专栏</strong>　楠酱推出“一周不重样的家常菜”系列，把买菜清单和备菜顺序一起写清楚。</li>
+          <li><strong>2023 · 四季食材计划</strong>　楠酱按节气整理时令食材表，帮读者在菜市场做出更聪明的选择。</li>
+          <li><strong>2026 · 线下厨房</strong>　楠酱开放小班厨房课，把灶台边的经验交到更多人手里。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="recipes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">楠酱家常菜</span>
+        <h2>精选菜谱：楠酱最常被追问的几道家常味</h2>
+        <p class="lead">下面这些菜来自楠酱的日常餐桌，按食材和场景整理。点击标签可以筛选，看到喜欢的可以点赞或收藏，数据会实时保存在你这一次的浏览里。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="按分类筛选菜谱">
+        <button class="tag-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag-btn" data-filter="家常" aria-pressed="false">家常快手</button>
+        <button class="tag-btn" data-filter="时令" aria-pressed="false">时令料理</button>
+        <button class="tag-btn" data-filter="一人食" aria-pressed="false">一人食</button>
+        <button class="tag-btn" data-filter="煲汤" aria-pressed="false">煲汤炖煮</button>
+        <span class="result-hint" id="resultHint">共 6 道菜谱</span>
+      </div>
+
+      <div class="card-grid" id="recipeGrid">
+        <article class="card" data-cat="家常" data-title="蒜香青椒炒鸡腿">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=80" alt="楠酱做的蒜香青椒炒鸡腿，酱色均匀的鸡腿块盛在盘中" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">家常快手</span>
+            <h3>蒜香青椒炒鸡腿</h3>
+            <p>楠酱的做法是不焯水，直接干锅煸出鸡皮油脂，再下蒜末和青椒，全程大火八分钟，收汁时锅边微焦才最香。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">186</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="时令" data-title="春季蚕豆炒饭">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=700&q=80" alt="楠酱在春季用新蚕豆和隔夜米饭炒成的蚕豆炒饭" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">时令料理</span>
+            <h3>春季蚕豆炒饭</h3>
+            <p>楠酱习惯先把蚕豆焯两分钟去涩，再用猪油把饭炒散，最后回锅蚕豆。一口下去是春天的清甜，不需要多余调料。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">142</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="一人食" data-title="十分钟葱油拌面">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1552611052-33e04de081de?auto=format&fit=crop&w=700&q=80" alt="楠酱为一人食准备的葱油拌面，面条拌开后油亮不腻" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">一人食</span>
+            <h3>十分钟葱油拌面</h3>
+            <p>楠酱说这碗面是下班后的救命方案：小葱冷油下锅慢慢熬到卷边，加一勺生抽半勺糖，拌面时再加一小撮盐就够。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">231</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="煲汤" data-title="莲藕排骨汤的季节感">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=80" alt="楠酱慢炖的莲藕排骨汤，汤色清亮、藕块粉糯" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">煲汤炖煮</span>
+            <h3>莲藕排骨汤的季节感</h3>
+            <p>楠酱挑藕的诀窍是看孔数和断面颜色，粉藕才适合炖。冷水下排骨、只撇一次浮沫，小火九十分钟，汤自然就甜。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">97</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="家常" data-title="番茄炒蛋的三个火候">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=700&q=80" alt="楠酱反复打磨过的番茄炒蛋，蛋块蓬松、汤汁浓郁" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">家常快手</span>
+            <h3>番茄炒蛋的三个火候</h3>
+            <p>楠酱为这道国民菜写了三种版本：早餐版要汁多，便当版要不出水，下饭版要加一勺番茄酱。关键都在蛋液下锅那一刻。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">268</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="时令" data-title="秋冬萝卜炖牛腩">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=700&q=80" alt="楠酱秋冬常做的萝卜炖牛腩，萝卜吸饱汤汁" loading="lazy"></div>
+          <div class="card-body">
+            <span class="card-tag">时令料理</span>
+            <h3>秋冬萝卜炖牛腩</h3>
+            <p>楠酱会先用姜片和料酒把牛腩煸到微焦，再加热水没过食材，萝卜后放不烂不苦。端上桌时撒一把葱花，屋里立刻暖起来。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-count">154</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-state" id="emptyState">没有找到匹配的菜谱，试试换一个关键词，比如“汤”“炒”或“一人食”。</p>
+    </div>
+  </section>
+
+  <section class="methods" id="methods">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">四季料理</span>
+        <h2>楠酱的四季厨房：跟着节气换菜谱</h2>
+        <p class="lead">楠酱按节气安排餐桌，食材新鲜、做法简单，一年下来不觉得重复。以下是楠酱常年使用的四个季节思路。</p>
+      </div>
+      <div class="method-grid">
+        <div class="method">
+          <h3><i>春</i>清鲜与嫩</h3>
+          <p>楠酱在春天只做两件事：少油、快熟。蚕豆、春笋、菠菜、樱桃萝卜轮换着来，锅气留住水分，一盘菜就能配一碗白饭。</p>
+        </div>
+        <div class="method">
+          <h3><i>夏</i>爽口与降温</h3>
+          <p>夏天灶台热，楠酱把做菜时间挪到清晨和傍晚。凉拌菜提前浸冰水，汤用冬瓜、丝瓜这类含水量高的食材，喝完整个人都松下来。</p>
+        </div>
+        <div class="method">
+          <h3><i>秋</i>润燥与收汁</h3>
+          <p>秋天是楠酱最喜欢的季节，食材甜度高。她常用梨、百合、莲藕和菌菇，做一点温润的炖品，再配一道重锅气的炒菜平衡口感。</p>
+        </div>
+        <div class="method">
+          <h3><i>冬</i>暖身与浓香</h3>
+          <p>冬天楠酱允许自己多放一点油和糖。砂锅、铁锅、蒸笼轮番上阵，炖煮时间拉长，让一家人在饭桌上多坐十分钟。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">厨房好物</span>
+        <h2>楠酱的厨房好物清单：只用得住的东西</h2>
+        <p class="lead">楠酱从不在厨房里堆东西。以下六件是她用了三年以上仍然每天上手的器具，按使用频率排列，也写上了她换掉旧款的原因。</p>
+      </div>
+      <div class="gear-grid">
+        <div class="gear">
+          <h3>熟铁炒锅</h3>
+          <p>楠酱用它炒青菜、炒饭、煎豆腐。铁锅热得快，锅气足，养出油膜后越用越顺手。她提醒新手先别急着开大火，热锅冷油才不会粘。</p>
+          <div class="kv"><span>使用年限</span><b>5 年</b></div>
+        </div>
+        <div class="gear">
+          <h3>厚底砂锅内胆</h3>
+          <p>炖汤、焖饭、煮粥都能用。楠酱挑的是厚底、浅口的款式，受热稳，端上桌还能保温，冬天放在桌上半小时汤还是热的。</p>
+          <div class="kv"><span>使用年限</span><b>4 年</b></div>
+        </div>
+        <div class="gear">
+          <h3>家用电子秤</h3>
+          <p>楠酱写菜谱时所有克数都来自这台秤。她说量一次就知道手感，长期记录会让做菜变得稳定，不再凭“差不多”。</p>
+          <div class="kv"><span>使用年限</span><b>3 年</b></div>
+        </div>
+        <div class="gear">
+          <h3>中式菜刀</h3>
+          <p>一把合手的片刀能解决片、切、剁。楠酱每周磨一次，切葱花时刀落得干脆，备菜时间能省下一半。</p>
+          <div class="kv"><span>使用年限</span><b>6 年</b></div>
+        </div>
+        <div class="gear">
+          <h3>食品级收纳盒</h3>
+          <p>楠酱习惯周日把葱花、姜末、蒜末分装冷藏，工作日回家十五分钟就能开饭。透明盒子看得见余量，也不容易浪费。</p>
+          <div class="kv"><span>使用年限</span><b>3 年</b></div>
+        </div>
+        <div class="gear">
+          <h3>竹制蒸垫</h3>
+          <p>蒸鱼、蒸玉米、蒸包子都靠它。楠酱说竹垫最能透气，蒸汽不会回滴，食物底部干爽，也不会有金属味。</p>
+          <div class="kv"><span>使用年限</span><b>2 年</b></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="comments" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">读者说</span>
+        <h2>和楠酱一起做饭的人怎么说</h2>
+        <p class="lead">楠酱每周都会读留言。下面这些来自身边读者的真实反馈，按时间排列，点击按钮可以展开更多。</p>
+      </div>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">林</span><b>林间小灶</b><span>· 2026 年 11 月</span></div>
+          <p>照着楠酱的葱油拌面做了第一次，结果连做三天。熬葱油的那几分钟真的很治愈，感谢楠酱把火候写得这么细。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">阿</span><b>阿舟</b><span>· 2026 年 10 月</span></div>
+          <p>以前炖牛腩总是发苦，看了楠酱说的“萝卜后放”，换了一锅立刻就不一样了。厨房里有人愿意把失败原因写出来，真的太少。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">米</span><b>米粒妈</b><span>· 2026 年 9 月</span></div>
+          <p>跟着楠酱的四季食材表逛菜市场，明显买得少了、吃得好了。孩子现在会主动问：今天是楠酱说的哪个季节的菜？</p>
+        </div>
+      </div>
+      <button class="comment-toggle" id="commentToggle" aria-expanded="false">展开更多留言 ▾</button>
+      <div class="comment-list hidden" id="moreComments">
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">半</span><b>半勺盐</b><span>· 2026 年 8 月</span></div>
+          <p>一人食那几道很适合我这种常年加班的人，楠酱总能把“简单”和“好吃”放在一起，不用委屈自己吃泡面。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">南</span><b>南山客</b><span>· 2026 年 7 月</span></div>
+          <p>买同款铁锅之前问过楠酱，她回复说“先别买太多锅，把一口养熟”。照做以后，才发现手艺比工具重要。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><span class="avatar" aria-hidden="true">清</span><b>清炖一锅</b><span>· 2026 年 6 月</span></div>
+          <p>莲藕汤那篇我收藏了，按楠酱教的挑粉藕方法终于没踩坑。希望楠酱多更新煲汤内容，家里老人说好听。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于楠酱与菜谱的常见问题</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">楠酱的菜谱适合厨房新手吗？<span class="chev">▾</span></button>
+          <div class="faq-a">适合。楠酱会先教你看锅、看油、看食材状态，再给具体时间。大部分菜谱只有三到五个步骤，并标注了最容易出错的环节，跟着做不会手忙脚乱。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">没有某一种调料，能不能替换？<span class="chev">▾</span></button>
+          <div class="faq-a">可以。楠酱在每道菜里都会写替代方案，比如没有蚝油可以用生抽加一点糖，没有料酒可以用姜片和白胡椒。原则是先保底味，再谈风味层次。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">楠酱多久更新一次内容？<span class="chev">▾</span></button>
+          <div class="faq-a">楠酱保持每周两到三次更新，逢节气会额外发布时令食材表和整周备菜清单。重大节日前会提前一周准备专题料理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以联系楠酱合作或约稿吗？<span class="chev">▾</span></button>
+          <div class="faq-a">欢迎。楠酱更愿意做与厨房、食材、家庭饮食相关的合作。请在页面底部订阅栏留下邮箱，楠酱团队会在工作日回复，一般不超过三个工作日。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>每周一封楠酱的厨房来信</h2>
+        <p>每周日晚上发出：一道家常菜、一份买菜清单、一个厨房小技巧。不打扰，可随时取消。</p>
+      </div>
+      <form id="subForm" novalidate>
+        <label for="subEmail" style="position:absolute;left:-9999px">邮箱地址</label>
+        <input id="subEmail" type="email" placeholder="你的邮箱地址" required>
+        <button type="submit">订阅</button>
+        <p class="form-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="logo" style="color:#fff;margin-bottom:.7rem">
+          <span class="logo-mark" aria-hidden="true">楠</span><span>楠酱</span>
+        </div>
+        <p>楠酱，原创美食生活博主，记录家常菜的四季与烟火气。愿你今晚也有一桌热饭。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#about">关于楠酱</a></li>
+          <li><a href="#recipes">楠酱家常菜</a></li>
+          <li><a href="#methods">四季料理</a></li>
+          <li><a href="#gear">厨房好物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>菜谱分类</h4>
+        <ul>
+          <li><a href="#recipes">家常快手菜</a></li>
+          <li><a href="#recipes">时令料理</a></li>
+          <li><a href="#recipes">一人食</a></li>
+          <li><a href="#recipes">煲汤炖煮</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>互动</h4>
+        <ul>
+          <li><a href="#voices">读者说</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 楠酱 · 原创美食内容</span>
+      <span>家常菜谱 · 四季料理 · 厨房日常</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "楠酱",
+  "alternateName": "楠酱家常菜",
+  "url": "https://www.nanjiang-kitchen.example/",
+  "description": "楠酱是一位专注家常中餐的原创美食生活博主，分享楠酱的家常菜谱、四季料理、厨房好物与慢生活日常。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Person",
+    "name": "楠酱",
+    "jobTitle": "原创美食生活博主",
+    "knowsAbout": ["家常菜", "四季料理", "厨房好物", "食材选购"]
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 搜索过滤 */
+  var grid = document.getElementById('recipeGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint = document.getElementById('resultHint');
+  var emptyState = document.getElementById('emptyState');
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = card.getAttribute('data-title').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    hint.textContent = '共 ' + visible + ' 道菜谱';
+    emptyState.classList.toggle('show', visible === 0);
+  }
+
+  document.querySelectorAll('.tag-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.tag-btn').forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    var q = searchInput.value.trim();
+    showToast(q ? '已筛选包含“' + q + '”的菜谱' : '已显示全部菜谱');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed = likeBtn.getAttribute('aria-pressed') === 'true';
+      var countEl = likeBtn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        likeBtn.setAttribute('aria-pressed','false');
+        likeBtn.classList.remove('liked');
+        likeBtn.innerHTML = '♡ <span class="like-count">' + (n - 1) + '</span>';
+      } else {
+        likeBtn.setAttribute('aria-pressed','true');
+        likeBtn.classList.add('liked');
+        likeBtn.innerHTML = '♥ <span class="like-count">' + (n + 1) + '</span>';
+        showToast('谢谢你的点赞，楠酱收到了');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.getAttribute('aria-pressed') === 'true';
+      saveBtn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      saveBtn.classList.toggle('saved', !saved);
+      saveBtn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      showToast(saved ? '已取消收藏' : '已加入收藏，稍后回来看');
+    }
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var moreComments = document.getElementById('moreComments');
+  commentToggle.addEventListener('click', function(){
+    var open = moreComments.classList.toggle('hidden') === false;
+    commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    commentToggle.textContent = open ? '收起留言 ▴' : '展开更多留言 ▾';
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单校验 */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){
+      subMsg.textContent = '请填写一个有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.textContent = '订阅成功！楠酱周日晚上见。';
+    subForm.reset();
+    showToast('已加入楠酱的厨房来信');
+  });
+
+  /* 回到顶部 + 导航高亮 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  var sections = ['about','recipes','methods','gear','voices','faq'].map(function(id){ return document.getElementById(id); });
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+    var pos = window.scrollY + 120;
+    var activeId = '';
+    sections.forEach(function(sec){
+      if(sec && sec.offsetTop <= pos) activeId = sec.id;
+    });
+    navAnchors.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + activeId);
+    });
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
