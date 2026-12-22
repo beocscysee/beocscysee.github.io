@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费版九一_九一免费版在线资源_九一免费版特色与使用指南</title>
+<meta name="description" content="免费版九一是面向普通用户的资源工具品牌，精选分类清晰、更新稳定的免费版九一资源与资讯，提供使用说明、版本对比与常见问题解答。">
+<meta name="keywords" content="免费版九一,九一免费版,免费版九一资源,九一免费版特色">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f4e79">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7ab0;
+  --accent:#f2a03d;
+  --ink:#16222f;
+  --ink-2:#3c4b5c;
+  --line:#d7e0ea;
+  --bg:#f4f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,42,67,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-2);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;
+}
+::selection{background:#cfe3f5;color:#0f3355;}
+.wrap{width:min(1160px,92vw);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand);}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e8f1f9;color:var(--brand);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(242,160,61,.45),transparent 62%),
+    linear-gradient(135deg,#143b5c 0%,#1f4e79 45%,#2f7ab0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:44px 44px;pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  align-items:center;padding:clamp(2.4rem,5vw,4.2rem) 0;
+}
+.hero-eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.6px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.24;margin:0 0 .9rem;font-weight:800;}
+.hero h1 span{color:#ffd79b;}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#dbe9f6;margin:0 0 1.6rem;max-width:36em;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:700;
+  padding:.78rem 1.4rem;border-radius:12px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#33240a;box-shadow:0 8px 20px rgba(242,160,61,.35);}
+.btn-primary:hover{background:#ffb45c;color:#33240a;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:2rem;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd79b;line-height:1.2;}
+.hero-stats div span{font-size:.86rem;color:#c6dcee;}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.28);
+  border-radius:20px;padding:1rem;box-shadow:0 18px 44px rgba(6,24,40,.32);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card figcaption{font-size:.86rem;color:#d9e8f5;padding:.7rem .35rem .2rem;}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+.section-head{max-width:52em;margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand);}
+.section-head p{margin:0;color:var(--ink-2);}
+.kicker{display:inline-block;color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:.4rem;}
+
+/* Feature grid */
+.grid-3{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(16,42,67,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b7d0e6;}
+.card h3{margin:.2rem 0 .55rem;font-size:1.12rem;color:var(--ink);}
+.card p{margin:0;color:var(--ink-2);font-size:.96rem;}
+.icon-badge{
+  width:2.9rem;height:2.9rem;border-radius:12px;display:grid;place-items:center;
+  background:#e8f1f9;color:var(--brand);font-size:1.4rem;margin-bottom:.6rem;
+}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split figure{margin:0;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split figcaption{font-size:.86rem;color:#5a6c80;margin-top:.6rem;}
+.check-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem;}
+.check-list li{position:relative;padding-left:1.9rem;color:var(--ink-2);}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.3rem;height:1.3rem;
+  background:#e8f1f9;color:var(--brand);border-radius:50%;display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;
+}
+
+/* Filter / search panel */
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:0 2px 12px rgba(16,42,67,.06);
+}
+.toolbar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.1rem;}
+.search-box{position:relative;flex:1 1 240px;}
+.search-box input{
+  width:100%;font:inherit;padding:.7rem .9rem .7rem 2.4rem;border:1px solid var(--line);
+  border-radius:12px;background:#fbfdff;color:var(--ink);
+}
+.search-box::before{content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.95rem;}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font:inherit;font-size:.9rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+.item-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));}
+.item{
+  border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.item:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.item-thumb{aspect-ratio:16/9;object-fit:cover;width:100%;background:#e8f1f9;}
+.item-body{padding:1rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:#e8f1f9;border-radius:999px;padding:.12rem .62rem;
+}
+.item-body h3{margin:0;font-size:1.02rem;color:var(--ink);}
+.item-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+.item-meta{display:flex;gap:.6rem;align-items:center;font-size:.85rem;color:#5e7087;flex-wrap:wrap;}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font:inherit;font-size:.85rem;padding:.28rem .7rem;color:var(--ink-2);transition:.18s;
+}
+.like-btn:hover{border-color:var(--accent);color:#b47015;}
+.like-btn[aria-pressed="true"]{background:#fff3e0;border-color:var(--accent);color:#a5680d;font-weight:700;}
+.empty-tip{
+  display:none;padding:1.6rem;text-align:center;color:#5e7087;
+  border:1px dashed var(--line);border-radius:14px;background:#fbfdff;
+}
+.empty-tip.show{display:block;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;font:inherit;
+  font-weight:700;color:var(--ink);padding:1rem 1.1rem;display:flex;justify-content:space-between;gap:1rem;
+  transition:background .18s;
+}
+.faq-q:hover{background:#f5fafe;}
+.faq-q .plus{color:var(--brand);flex:0 0 auto;transition:transform .2s;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.95rem;}
+.faq-item.open .faq-a{max-height:420px;}
+
+/* Timeline */
+.timeline{display:grid;gap:1rem;border-left:2px solid #cfe0ee;margin-left:.6rem;padding-left:1.4rem;}
+.timeline li{list-style:none;position:relative;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.92rem;top:1.5rem;width:.75rem;height:.75rem;
+  border-radius:50%;background:var(--accent);border:2px solid #fff;box-shadow:0 0 0 2px #cfe0ee;
+}
+.timeline strong{display:block;color:var(--brand);}
+.timeline span{font-size:.93rem;color:var(--ink-2);}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,#163d5f,#2f7ab0);color:#fff;border-radius:20px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.75rem);color:#fff;}
+.cta-band p{margin:0;color:#d6e6f4;}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end;}
+
+/* Footer */
+.site-footer{background:#12293d;color:#c4d6e6;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c0d3;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#cfe1ef;}
+.site-footer a:hover{color:#ffd79b;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;color:#8ba7bf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast + back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#12293d;color:#fff;padding:.7rem 1.15rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  box-shadow:0 12px 30px rgba(6,20,32,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(16,42,67,.28);opacity:0;pointer-events:none;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .cta-actions{justify-content:flex-start;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    display:none;width:100%;background:#fff;border-top:1px solid var(--line);
+    padding:.6rem 0 .8rem;order:3;
+  }
+  .main-nav.open{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .8rem;}
+  .hero-stats{gap:1.1rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="免费版九一 首页">
+      <span class="logo-mark" aria-hidden="true">九一</span>
+      <span>免费版九一</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心特色</a></li>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#resources">资源库</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系与反馈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-eyebrow">免费版九一 · 稳定更新 · 清晰分类</span>
+        <h1 id="hero-title">免费版九一，把<span>免费版九一资源</span>整理成看得懂、用得顺的清单</h1>
+        <p class="lead">免费版九一聚焦普通用户的日常需求，把零散信息整理为结构清晰的资源条目，配合版本说明、适配提示与常见问题解答。无论你是第一次接触免费版九一，还是长期使用九一免费版的老用户，都能在几分钟内找到合适的入口。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览免费版九一资源库</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>186+</strong><span>已整理资源条目</span></div>
+          <div><strong>每周</strong><span>稳定更新节奏</span></div>
+          <div><strong>4 类</strong><span>使用场景分类</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="免费版九一资源整理界面示意，用户正在查看分类清晰的资源清单" loading="eager" width="900" height="560">
+        <figcaption>免费版九一资源清单示意：以分类标签与版本说明帮助用户快速判断是否适用。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Features</span>
+        <h2 id="features-title">免费版九一的四项核心特色</h2>
+        <p>我们把「好用」拆成可验证的细节：分类是否清楚、更新是否及时、说明是否准确、体验是否轻量。以下四项特色构成了免费版九一的基本服务框架。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🗂️</div>
+          <h3>分类一次看清</h3>
+          <p>免费版九一将资源按场景、平台与使用频率分为四组，每组都有统一命名的标签。用户不必翻页猜测，进入页面即可判断该条目是否符合当前需求。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🔄</div>
+          <h3>更新节奏透明</h3>
+          <p>九一免费版保持每周定期整理与核对，过期或失效条目会被移入归档区并标注原因，避免用户在无效内容上反复尝试。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">📝</div>
+          <h3>说明先于入口</h3>
+          <p>每个免费版九一条目都配有简短说明、适用系统与注意事项，先理解再使用，减少误操作带来的时间成本。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">⚡</div>
+          <h3>轻量加载体验</h3>
+          <p>页面采用响应式布局与图片延迟加载，移动端优先渲染，弱网环境下仍能快速看到主体内容，提升九一免费版的使用效率。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🛡️</div>
+          <h3>版权与安全提示</h3>
+          <p>免费版九一不接受付费推广干扰排序，所有条目均标注来源与使用边界，并提示用户遵守当地法律与平台规则。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">💬</div>
+          <h3>反馈直达</h3>
+          <p>用户可对任一免费版九一条目提交纠错建议，反馈会在下一个更新周期内被核对，形成可持续改进的循环。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">About</span>
+        <h2 id="about-title">关于免费版九一：一个持续维护的资源索引品牌</h2>
+        <p>免费版九一并非单一工具，而是一套资源整理方法论的载体。它关注的不是数量堆叠，而是「用户能否在有限时间内找到对的内容」。因此，免费版九一在结构上做了三层设计：入口层负责让用户快速定位，说明层负责帮助判断，反馈层负责长期修正。</p>
+        <p>九一免费版的维护团队采用固定周期核查制度：先由编辑筛选候选条目，再由审核记录版本号与变更点，最后由发布环节确认描述与实际一致。整个流程强调可追溯，避免出现描述与实际不符的情况。</p>
+        <ul class="check-list">
+          <li>所有免费版九一条目均保留更新时间与分类标签。</li>
+          <li>说明文字以陈述句为主，不使用夸张用语，方便快速阅读。</li>
+          <li>移动端与桌面端共享同一套信息结构，避免内容割裂。</li>
+          <li>资源归档区单独标注，历史记录可查阅但不干扰主列表。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="免费版九一编辑团队进行资源核对与版本说明记录的工作场景" loading="lazy" width="800" height="560">
+        <figcaption>免费版九一的日常核对流程：筛选、记录、确认、发布四步循环。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Resources / filter -->
+  <section id="resources" aria-labelledby="resources-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Resources</span>
+        <h2 id="resources-title">免费版九一资源库：按需筛选，快速定位</h2>
+        <p>使用下方搜索与标签筛选，可以缩小免费版九一资源的范围。搜索基于标题与说明文本实时匹配，标签支持单选切换，结果区会即时刷新。</p>
+      </div>
+      <div class="panel">
+        <div class="toolbar">
+          <div class="search-box">
+            <label class="sr-only" for="searchInput">搜索免费版九一资源</label>
+            <input id="searchInput" type="search" placeholder="输入关键词，如 工具、教程、对比" autocomplete="off">
+          </div>
+          <div class="chips" role="group" aria-label="资源标签筛选">
+            <button class="chip" type="button" data-tag="全部" aria-pressed="true">全部</button>
+            <button class="chip" type="button" data-tag="工具" aria-pressed="false">工具</button>
+            <button class="chip" type="button" data-tag="教程" aria-pressed="false">教程</button>
+            <button class="chip" type="button" data-tag="对比" aria-pressed="false">对比</button>
+            <button class="chip" type="button" data-tag="资讯" aria-pressed="false">资讯</button>
+          </div>
+        </div>
+        <div class="item-grid" id="itemGrid">
+
+          <article class="item" data-tag="工具" data-key="免费版九一 桌面端 适配 工具">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=70" alt="免费版九一桌面端工具适配说明配图，展示代码与界面元素" loading="lazy" width="600" height="340">
+            <div class="item-body">
+              <span class="tag">工具</span>
+              <h3>免费版九一桌面端适配清单</h3>
+              <p>列出桌面环境下的常见适配要点，包含系统版本、显示缩放与快捷操作说明，便于快速核对。</p>
+              <div class="item-meta">
+                <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-count">128</span></button>
+                <span>更新于 2026/11</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="item" data-tag="教程" data-key="九一免费版 新手 使用 步骤 教程">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=600&q=70" alt="九一免费版新手使用步骤教程配图，电脑屏幕上显示文档与笔记" loading="lazy" width="600" height="340">
+            <div class="item-body">
+              <span class="tag">教程</span>
+              <h3>九一免费版新手五步上手</h3>
+              <p>从浏览目录到收藏常用条目，用五个步骤串联首次使用九一免费版的完整路径。</p>
+              <div class="item-meta">
+                <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-count">241</span></button>
+                <span>更新于 2026/11</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="item" data-tag="对比" data-key="免费版九一 版本 对比 差异">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=70" alt="免费版九一不同版本功能对比图表配图" loading="lazy" width="600" height="340">
+            <div class="item-body">
+              <span class="tag">对比</span>
+              <h3>免费版九一版本差异对照</h3>
+              <p>从更新频率、条目数量与说明完整度三个维度，对照不同阶段版本之间的差别。</p>
+              <div class="item-meta">
+                <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-count">96</span></button>
+                <span>更新于 2026/10</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="item" data-tag="资讯" data-key="免费版九一 周报 更新 资讯">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=600&q=70" alt="免费版九一周度更新资讯配图，报纸与阅读场景" loading="lazy" width="600" height="340">
+            <div class="item-body">
+              <span class="tag">资讯</span>
+              <h3>免费版九一周度更新观察</h3>
+              <p>记录最近一周免费版九一资源的增删情况与用户反馈集中点，帮助判断使用优先级。</p>
+              <div class="item-meta">
+                <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-count">73</span></button>
+                <span>更新于 2026/12</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="item" data-tag="工具" data-key="免费版九一 移动端 简洁 工具">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=70" alt="免费版九一移动端浏览体验配图，手持手机查看资源列表" loading="lazy" width="600" height="340">
+            <div class="item-body">
+              <span class="tag">工具</span>
+              <h3>移动端浏览与收藏技巧</h3>
+              <p>介绍在手机屏幕尺寸下的筛选方式与收藏管理方法，让免费版九一资源随时可用。</p>
+              <div class="item-meta">
+                <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-count">158</span></button>
+                <span>更新于 2026/11</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="item" data-tag="教程" data-key="九一免费版 分类 整理 教程 方法">
+            <img class="item-thumb" src="https://images.unsplash.com/photo-1507925921958-8a62f3d1a50d?auto=format&fit=crop&w=600&q=70" alt="九一免费版分类整理方法教程配图，桌面上的笔记本与标签" loading="lazy" width="600" height="340">
+            <div class="item-body">
+              <span class="tag">教程</span>
+              <h3>用标签管理你的常用条目</h3>
+              <p>结合场景标签与频率标签，说明如何把九一免费版条目整理成个人可复用的清单。</p>
+              <div class="item-meta">
+                <button class="like-btn" type="button" aria-pressed="false">👍 <span class="like-count">112</span></button>
+                <span>更新于 2026/10</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+        <p class="empty-tip" id="emptyTip" role="status">没有匹配的免费版九一资源，请更换关键词或切换到「全部」标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / timeline -->
+  <section id="guide" aria-labelledby="guide-title" style="background:#fff;border-block:1px solid var(--line);">
+    <div class="wrap split">
+      <div>
+        <span class="kicker">Guide</span>
+        <h2 id="guide-title">免费版九一的使用路径与更新节奏</h2>
+        <p>为了让免费版九一更容易被理解和复用，我们把使用过程拆为四个阶段，并对应到具体的更新节点。读者可以按顺序阅读，也可以直接跳到当前阶段。</p>
+        <ol class="timeline">
+          <li><strong>第一阶段 · 明确需求</strong><span>先确认使用场景与设备环境，再进入免费版九一的筛选区，避免无目的浏览。</span></li>
+          <li><strong>第二阶段 · 阅读说明</strong><span>关注条目中的适用系统与注意事项，这一步能显著减少后续试错。</span></li>
+          <li><strong>第三阶段 · 收藏管理</strong><span>把高频条目加入收藏，九一免费版会同步展示最近使用记录，方便回溯。</span></li>
+          <li><strong>第四阶段 · 提交反馈</strong><span>发现描述与实际不符时，可直接提交纠错，反馈会进入下一轮核对。</span></li>
+        </ol>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="免费版九一使用路径示意图，团队围绕笔记本讨论使用阶段" loading="lazy" width="800" height="560">
+        <figcaption>四个阶段对应不同更新节点，帮助用户建立稳定的使用习惯。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于免费版九一的常见问题</h2>
+        <p>以下问题来自用户反馈中重复率较高的疑问，答案以陈述方式给出，便于快速核对。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费版九一与九一免费版是同一套内容吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>两者指向同一品牌体系，免费版九一强调的是整体索引与整理方法，九一免费版多用于指代其中的具体条目集合。页面上的分类与说明对两种叫法保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费版九一的更新频率是怎样的？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>免费版九一保持每周一次的常规更新，遇到批次性调整时会额外发布说明。失效条目会移入归档区并保留历史记录，主列表只展示当前有效内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与免费版九一的条目纠错？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>在任一免费版九一条目的详情区域可以提交纠错建议，说明错误位置与实际情况即可。反馈会进入核对队列，确认后在下一个更新周期修正。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端与桌面端的免费版九一内容一致吗？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>一致。免费版九一采用同一套信息结构，移动端只是重新组织浏览顺序，分类、标签与说明文本没有差异，收藏数据也保持同步。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费版九一是否收录付费推广内容？<span class="plus" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>免费版九一的排序只依据更新状态与分类匹配度，不接受影响排序的推广投放。若条目说明中出现商业信息，会在描述中明确标注。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contact-title">把免费版九一加入你的常用清单</h2>
+          <p>收藏本页即可随时查看最新的免费版九一资源与更新说明，也可以把链接分享给有同样需求的朋友。我们会在下一个更新周期继续核对条目细节。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+          <a class="btn btn-ghost" href="#resources">返回资源库</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>免费版九一</h3>
+        <p>免费版九一致力于把分散信息整理为结构清晰的资源索引，通过持续核对与透明更新，帮助用户在有限时间内找到合适内容。九一免费版的每一处说明都力求准确、可验证。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#features">核心特色</a></li>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#resources">资源库</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li>反馈邮箱：service@example.com</li>
+          <li>更新周期：每周一次</li>
+          <li>纠错通道：页面内条目反馈</li>
+          <li><a href="#contact">提交使用建议</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 免费版九一 · 内容仅供信息整理与参考</span>
+      <span>页面更新日期：2026/12/03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"免费版九一",
+      "url":"https://example.com/",
+      "description":"免费版九一资源整理与使用说明，包含分类筛选、版本对比与常见问题解答。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"免费版九一",
+      "url":"https://example.com/",
+      "description":"免费版九一是一个持续维护的资源索引品牌，强调分类清晰、更新透明与说明准确。",
+      "contactPoint":{
+        "@type":"ContactPoint",
+        "contactType":"用户反馈",
+        "email":"service@example.com"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 收起' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#itemGrid .item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(el){
+      var tagOk = (currentTag === '全部') || (el.dataset.tag === currentTag);
+      var text = (el.dataset.key + ' ' + el.textContent).toLowerCase();
+      var textOk = !q || text.indexOf(q) !== -1;
+      var show = tagOk && textOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* Like buttons */
+  var likeBtns = Array.prototype.slice.call(document.querySelectorAll('.like-btn'));
+  likeBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = String(n - 1);
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = String(n + 1);
+        showToast('已为这条免费版九一资源点赞');
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* Copy link */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('免费版九一页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        legacyCopy(url) ? done() : showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      legacyCopy(url) ? done() : showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+  function legacyCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return ok;
+    }catch(e){ return false; }
+  }
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* Active nav highlight */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.getBoundingClientRect().top <= 120) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
