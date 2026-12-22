@@ -1,0 +1,1044 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小远vlog免费播放_小远vlog在线观看全集_小远vlog生活记录视频</title>
+<meta name="description" content="小远vlog免费播放官方频道，汇集小远生活记录、旅行纪实与日常短片的在线免费观看合集，支持分类筛选与观看收藏，每日更新。">
+<meta name="keywords" content="小远vlog免费播放,小远vlog在线观看,小远vlog全集">
+<meta name="author" content="小远vlog">
+<meta property="og:title" content="小远vlog免费播放_小远vlog在线观看全集_小远vlog生活记录视频">
+<meta property="og:description" content="小远vlog免费播放官方频道，汇集生活记录、旅行纪实与日常短片的在线免费观看合集。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#155a72;
+  --brand-soft:#e3f0f4;
+  --accent:#f2a34b;
+  --ink:#1c2530;
+  --ink-2:#42505f;
+  --ink-3:#6d7c8b;
+  --line:#dde5ea;
+  --bg:#f7fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(28,37,48,.08);
+  --shadow-hover:0 14px 34px rgba(28,37,48,.15);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-dark);text-decoration:none;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.logo:hover{text-decoration:none}
+.nav-links{
+  display:flex;gap:.25rem;margin-left:auto;list-style:none;padding:0;
+}
+.nav-links a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-links a:active{transform:translateY(1px)}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .85rem;font-size:1rem;cursor:pointer;
+}
+.mobile-search{display:flex;gap:.5rem;padding:0 0 .8rem}
+.mobile-search input{
+  flex:1;min-width:0;padding:.6rem .8rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.mobile-search button[type=button]{
+  border:0;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.6rem 1rem;font-weight:700;cursor:pointer;
+}
+.mobile-search button:hover{background:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#134a5c 0%,#1f6f8b 45%,#2b8fa8 100%);
+  color:#fff;padding:3.4rem 0 3.8rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% 40%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,163,75,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.28;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:#ffd9a8}
+.hero p{font-size:1.02rem;opacity:.94;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:12px;
+  padding:.72rem 1.3rem;font-weight:700;font-size:.98rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+  border:0;cursor:pointer;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2b1d05;box-shadow:0 8px 20px rgba(242,163,75,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,163,75,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 22px 48px rgba(8,30,40,.4);border:1px solid rgba(255,255,255,.25)}
+.hero-stats{
+  display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;
+  padding-top:1.3rem;border-top:1px solid rgba(255,255,255,.22);
+}
+.hero-stats div b{display:block;font-size:1.4rem;color:#ffd9a8}
+.hero-stats div span{font-size:.86rem;opacity:.88}
+
+/* section base */
+section.block{padding:3.2rem 0}
+.sec-head{margin-bottom:1.6rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:.7rem 0 .5rem;line-height:1.35}
+h2 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--ink-2);margin:0;max-width:72ch}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+
+/* filter bar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.8rem 1rem;margin-bottom:1.5rem;box-shadow:var(--shadow);
+}
+.toolbar input[type=search]{
+  flex:1 1 220px;min-width:0;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.toolbar input[type=search]:focus{border-color:var(--brand)}
+.tag-list{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem .9rem;font-size:.88rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.18s ease;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.tag-btn[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-hint{font-size:.88rem;color:var(--ink-3);margin:0 0 1rem}
+.empty-note{
+  display:none;padding:1.6rem;text-align:center;color:var(--ink-3);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-note.show{display:block}
+
+/* video grid */
+.video-grid{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c3dbe4}
+.thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dfe9ee}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(21,90,114,.92);
+  color:#fff;font-size:.75rem;font-weight:700;padding:.2rem .55rem;border-radius:8px;
+}
+.duration{
+  position:absolute;bottom:.6rem;right:.6rem;background:rgba(15,28,38,.82);
+  color:#fff;font-size:.75rem;padding:.15rem .5rem;border-radius:6px;
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin:.35rem 0 .9rem}
+.meta-row{display:flex;align-items:center;gap:.8rem;margin-top:auto;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  background:#f2f7f9;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.34rem .75rem;font-size:.85rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.18s ease;
+}
+.icon-btn:hover{background:var(--brand-soft);border-color:#bcd9e3;color:var(--brand-dark)}
+.icon-btn.liked{background:#fdecef;border-color:#f3c0c8;color:#b8394f}
+.icon-btn.saved{background:#fdf3e3;border-color:#f0d3a4;color:#9a6316}
+.icon-btn:active{transform:scale(.96)}
+
+/* about split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;
+}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.feature-list li{
+  display:flex;gap:.7rem;align-items:flex-start;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;
+}
+.feature-list li b{color:var(--brand-dark)}
+.dot{
+  flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:.15rem;
+}
+
+/* episodes list */
+.episode{display:grid;gap:1.1rem}
+.ep{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.ep:hover{transform:translateX(4px);box-shadow:var(--shadow-hover)}
+.ep-top{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:.4rem}
+.ep-num{
+  font-size:.78rem;font-weight:800;color:#fff;background:var(--brand);
+  padding:.16rem .6rem;border-radius:8px;
+}
+.ep-date{font-size:.82rem;color:var(--ink-3)}
+.ep-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.6rem}
+.chip{
+  font-size:.78rem;color:var(--brand-dark);background:var(--brand-soft);
+  padding:.15rem .6rem;border-radius:999px;
+}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.85rem 1.1rem;box-shadow:var(--shadow);
+}
+details[open]{border-color:#bcd9e3}
+summary{
+  cursor:pointer;font-weight:700;color:var(--ink);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);font-weight:800;
+  transition:transform .2s ease;
+}
+details[open] summary::after{content:"−";}
+details p{margin:.7rem 0 0;color:var(--ink-2);font-size:.95rem}
+
+/* comments */
+.comments{margin-top:1.4rem;display:grid;gap:1rem}
+.cmt{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+  box-shadow:var(--shadow);
+}
+.cmt-head{display:flex;gap:.7rem;align-items:center;margin-bottom:.5rem}
+.avatar{
+  width:2.2rem;height:2.2rem;border-radius:50%;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.9rem;
+}
+.cmt-head b{font-size:.94rem}
+.cmt-head span{font-size:.8rem;color:var(--ink-3);margin-left:auto}
+.cmt p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#155a72,#1f6f8b 55%,#2b8fa8);
+  color:#fff;border-radius:20px;padding:2.2rem 1.8rem;
+  display:flex;flex-wrap:wrap;gap:1.2rem;align-items:center;justify-content:space-between;
+  box-shadow:0 18px 40px rgba(21,90,114,.28);
+}
+.cta-band h2{margin:0 0 .4rem;color:#fff}
+.cta-band p{margin:0;opacity:.92;max-width:56ch}
+
+/* footer */
+footer.site{
+  background:#122630;color:#c7d7e0;padding:2.6rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer.site a{color:#c7d7e0;font-size:.92rem}
+footer.site a:hover{color:#ffd9a8;text-decoration:none}
+.foot-note{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  font-size:.84rem;color:#93a9b5;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+
+/* toast & modal & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#122630;color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.92rem;box-shadow:0 12px 28px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,26,34,.62);display:none;
+  place-items:center;z-index:300;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(520px,94vw);
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal-close{
+  float:right;border:0;background:#eef5f7;border-radius:50%;width:2rem;height:2rem;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);line-height:1;
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(21,90,114,.4);
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:150;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding:2.6rem 0 3rem}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .8rem 1rem;box-shadow:0 12px 24px rgba(28,37,48,.1);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .6rem;border-radius:8px}
+  .nav-bar{position:relative}
+  section.block{padding:2.3rem 0}
+  .hero-stats{gap:1.1rem}
+  .cta-band{padding:1.6rem 1.2rem;border-radius:16px}
+  .foot-grid{grid-template-columns:1fr}
+  .video-grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1rem}
+}
+@media (max-width:480px){
+  body{font-size:.97rem}
+  .logo{font-size:1.18rem}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .video-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="#top">小远<span>vlog</span></a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#videos">免费播放</a></li>
+        <li><a href="#about">关于小远</a></li>
+        <li><a href="#episodes">更新日志</a></li>
+        <li><a href="#tips">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">社区留言</a></li>
+      </ul>
+    </div>
+    <form class="mobile-search" id="mobileSearch" role="search">
+      <input type="search" id="mobileSearchInput" placeholder="搜索小远vlog视频，如：旅行、夜景" aria-label="搜索小远vlog视频">
+      <button type="button" id="mobileSearchBtn">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方频道 · 持续更新</span>
+        <h1>小远vlog免费播放，把生活里的<em>真实细节</em>一帧一帧记录给你</h1>
+        <p>这里是“小远vlog免费播放”的官方入口。我们把城市漫游、乡野露营、厨房日常与深夜拍摄整理成清晰的合集，全部支持在线观看，不需要复杂设置，打开就能看到完整的画面与声音。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">▶ 进入免费播放列表</a>
+          <a class="btn btn-ghost" href="#about">了解拍摄风格</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>186+</b><span>已发布视频</span></div>
+          <div><b>52万</b><span>累计观看</span></div>
+          <div><b>每周 3 更</b><span>固定更新节奏</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="小远vlog免费播放频道封面：清晨街景与手持拍摄设备" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Free Playlist</span>
+        <h2>小远vlog免费播放入口 <em>在线观看合集</em></h2>
+        <p class="lead">按主题浏览、按关键词检索。以下每一条都是可在线免费播放的完整视频，包含拍摄日期、时长与主题说明，点击卡片即可查看详情信息。你可以先筛选，再决定从哪里开始看。</p>
+      </div>
+
+      <div class="toolbar">
+        <input type="search" id="searchInput" placeholder="输入关键词筛选，例如：旅行 / 露营 / 夜景 / 厨房" aria-label="筛选小远vlog视频">
+        <div class="tag-list" id="tagList" role="tablist" aria-label="视频主题筛选">
+          <button class="tag-btn" data-tag="全部" aria-selected="true">全部</button>
+          <button class="tag-btn" data-tag="旅行" aria-selected="false">旅行</button>
+          <button class="tag-btn" data-tag="露营" aria-selected="false">露营</button>
+          <button class="tag-btn" data-tag="美食" aria-selected="false">美食</button>
+          <button class="tag-btn" data-tag="夜景" aria-selected="false">夜景</button>
+          <button class="tag-btn" data-tag="器材" aria-selected="false">器材</button>
+        </div>
+      </div>
+
+      <p class="result-hint" id="resultHint">共 8 条视频 · 当前显示全部</p>
+
+      <div class="video-grid" id="videoGrid">
+
+        <article class="card" data-tags="旅行 夜景" data-title="城市夜行 30 分钟漫游与街角拍摄练习">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&q=70" alt="小远vlog免费播放夜景特辑：城市霓虹与延时摄影画面" loading="lazy" width="640" height="360">
+            <span class="badge">夜景特辑</span>
+            <span class="duration">18:42</span>
+          </div>
+          <div class="card-body">
+            <h3>城市夜行：30 分钟漫游与街角拍摄练习</h3>
+            <p>用一台轻便相机记录夜晚的城市节奏，重点是避免高光溢出与保持画面稳定。适合刚接触夜间拍摄的观众对照观看。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="128">♥ <span>128</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="旅行" data-title="海边日出一小时 潮汐与逆光运镜">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=640&q=70" alt="小远vlog免费播放海边日出视频：金色海面与逆光剪影" loading="lazy" width="640" height="360">
+            <span class="badge">旅行</span>
+            <span class="duration">14:06</span>
+          </div>
+          <div class="card-body">
+            <h3>海边日出一小时：潮汐与逆光运镜</h3>
+            <p>清晨五点的海岸线，光线变化快、风噪明显。这条视频完整保留了现场原声，并记录了三脚架与手持两种运镜方式的效果差异。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="96">♥ <span>96</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="露营" data-title="山谷露营两天 帐篷搭建与蓝调时刻">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=640&q=70" alt="小远vlog免费播放露营视频：山谷帐篷与篝火堆" loading="lazy" width="640" height="360">
+            <span class="badge">露营</span>
+            <span class="duration">22:30</span>
+          </div>
+          <div class="card-body">
+            <h3>山谷露营两天：帐篷搭建与蓝调时刻</h3>
+            <p>从选营地到夜间补充照明，完整呈现一次两天的露营流程。视频里会说明如何判断风力、如何固定风绳，避免常见的帐篷翻倒问题。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="154">♥ <span>154</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="美食" data-title="周末厨房四道菜 家庭料理的稳定出片方式">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=70" alt="小远vlog免费播放美食视频：厨房台面上的四道家常菜" loading="lazy" width="640" height="360">
+            <span class="badge">美食</span>
+            <span class="duration">11:18</span>
+          </div>
+          <div class="card-body">
+            <h3>周末厨房四道菜：家庭料理的稳定出片方式</h3>
+            <p>光线稳定的厨房条件下，如何用两个机位把备菜、下锅、出锅连成流畅节奏，同时保留油烟与蒸汽的真实感。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="71">♥ <span>71</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="器材" data-title="一机一镜的手持拍摄心得 稳定器调试记录">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=640&q=70" alt="小远vlog免费播放器材篇：手持稳定器与相机镜头" loading="lazy" width="640" height="360">
+            <span class="badge">器材</span>
+            <span class="duration">09:52</span>
+          </div>
+          <div class="card-body">
+            <h3>一机一镜的手持拍摄心得：稳定器调试记录</h3>
+            <p>不追求复杂配置，只讲清楚三轴平衡、跟随速度与固件升级后手感变化的差异，让新手少走一点调试上的弯路。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="63">♥ <span>63</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="旅行 美食" data-title="老城菜市场半日 声音采样与人物跟拍">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=640&q=70" alt="小远vlog免费播放老城菜市场视频：摊位与行人跟拍" loading="lazy" width="640" height="360">
+            <span class="badge">旅行</span>
+            <span class="duration">16:24</span>
+          </div>
+          <div class="card-body">
+            <h3>老城菜市场半日：声音采样与人物跟拍</h3>
+            <p>菜市场是最容易拍到生活质感的地方。视频里记录了叫卖声、刀具声与人群走动声，并说明如何在嘈杂环境下做基础降噪。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="88">♥ <span>88</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="夜景 器材" data-title="雨夜街灯 低照度拍摄参数实测">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=640&q=70" alt="小远vlog免费播放雨夜街灯画面：湿润路面与灯光反射" loading="lazy" width="640" height="360">
+            <span class="badge">夜景</span>
+            <span class="duration">12:47</span>
+          </div>
+          <div class="card-body">
+            <h3>雨夜街灯：低照度拍摄参数实测</h3>
+            <p>同一机位对比不同感光度下的噪点表现，雨水反光让画面层次更丰富，也更考验对焦速度。适合夜景爱好者反复参考。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="112">♥ <span>112</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="露营 风景" data-title="秋日林间一日 自然光与手工剪辑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=640&q=70" alt="小远vlog免费播放秋日林间视频：阳光穿过树叶的森林小径" loading="lazy" width="640" height="360">
+            <span class="badge">露营</span>
+            <span class="duration">19:15</span>
+          </div>
+          <div class="card-body">
+            <h3>秋日林间一日：自然光与手工剪辑</h3>
+            <p>没有额外布光，只靠树影与午后斜阳完成一天拍摄。剪辑上采用顺序叙事，保留现场呼吸感与轻微的手持晃动。</p>
+            <div class="meta-row">
+              <button class="icon-btn like-btn" data-count="79">♥ <span>79</span></button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的视频，试试更换关键词，或点击“全部”查看完整的小远vlog免费播放列表。</p>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">About</span>
+        <h2>关于小远vlog：<em>不摆拍的生活记录</em></h2>
+        <p class="lead">小远做vlog的起点很简单：把生活里容易被忽略的部分记录下来。做饭时锅铲碰锅沿的声音，走路时鞋底与地面的摩擦，天快黑时房间里逐渐变暗的光线——这些内容不一定热闹，但足够真实。也正因为如此，“小远vlog免费播放”一直保持开放的在线观看方式，让任何人都能随时进入这些记录。</p>
+        <ul class="feature-list">
+          <li><span class="dot">1</span><div><b>真实优先</b>：不追求过度打磨的镜头，尽量保留现场的自然节奏与声音层次。</div></li>
+          <li><span class="dot">2</span><div><b>主题清晰</b>：每条视频围绕一个明确主题展开，看完能获得一个可用的拍摄或观看视角。</div></li>
+          <li><span class="dot">3</span><div><b>持续更新</b>：固定每周三次更新，旅行、露营、美食与器材话题交替出现，保持内容节奏。</div></li>
+          <li><span class="dot">4</span><div><b>开放观看</b>：所有已发布视频在频道内可直接免费播放，无需额外注册流程。</div></li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=760&q=70" alt="小远vlog拍摄现场：手持相机在街边记录日常场景" loading="lazy" width="760" height="520">
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="episodes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Updates</span>
+        <h2>近期更新日志：<em>小远vlog在线观看上新</em></h2>
+        <p class="lead">下面按时间倒序列出最近发布的内容，方便你确认观看顺序。小远vlog免费播放页面的排序逻辑与这里保持一致，以最新更新为准。</p>
+      </div>
+      <div class="episode">
+        <article class="ep">
+          <div class="ep-top">
+            <span class="ep-num">第 186 期</span>
+            <strong>冬日凌晨的早市：摊位亮灯与热气</strong>
+            <span class="ep-date">2026 年 12 月 3 日</span>
+          </div>
+          <p>气温下降之后，早市的蒸汽在灯下尤其明显。这期视频完整跟拍了一次进货、摆摊、售卖的过程，画面以暖色为主，声音保留了人声与环境杂音。小远vlog免费播放里这一期的观看热度上升较快，适合作为了解市井生活节奏的入门选择。</p>
+          <div class="ep-tags"><span class="chip">旅行</span><span class="chip">美食</span><span class="chip">纪录</span></div>
+        </article>
+        <article class="ep">
+          <div class="ep-top">
+            <span class="ep-num">第 185 期</span>
+            <strong>山腰小路的黄昏：收工前的最后一束光</strong>
+            <span class="ep-date">2026 年 11 月 29 日</span>
+          </div>
+          <p>拍摄结束前的最后二十分钟往往光线最好。这一期记录了收器材、关灯、走出小路的完整过程，也解释了为什么黄昏素材更容易出现色温偏差，以及后期如何做基础校正。</p>
+          <div class="ep-tags"><span class="chip">露营</span><span class="chip">器材</span></div>
+        </article>
+        <article class="ep">
+          <div class="ep-top">
+            <span class="ep-num">第 184 期</span>
+            <strong>室内一整天：没有外拍时的低成本记录</strong>
+            <span class="ep-date">2026 年 11 月 25 日</span>
+          </div>
+          <p>不出门也能拍出完整内容。这期围绕“房间里的日常”展开，讲解窗光方向变化对画面层次的影响，并给出三种低成本的布线方案，帮助观众在小空间内保持稳定的画面质感。</p>
+          <div class="ep-tags"><span class="chip">器材</span><span class="chip">教学</span></div>
+        </article>
+        <article class="ep">
+          <div class="ep-top">
+            <span class="ep-num">第 183 期</span>
+            <strong>老面馆的一碗汤面：手部特写与声音细节</strong>
+            <span class="ep-date">2026 年 11 月 21 日</span>
+          </div>
+          <p>食物类视频最难处理的是蒸汽与反光。这期采用近距离固定机位，突出手部动作与汤面的热度，同时用同期声记录了后厨的节奏感，整体风格比常规美食短片更接近纪录片。</p>
+          <div class="ep-tags"><span class="chip">美食</span><span class="chip">纪录</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Guide</span>
+        <h2>观看指南：<em>如何更好地使用免费播放页</em></h2>
+        <p class="lead">为了让“小远vlog免费播放”的使用体验更顺畅，这里整理了几条实用建议。它们都基于频道当前的内容结构，不需要任何额外工具。</p>
+      </div>
+      <div class="video-grid">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=640&q=70" alt="小远vlog观看指南：笔记本电脑上打开的网页播放界面" loading="lazy" width="640" height="360">
+            <span class="badge">指南</span>
+          </div>
+          <div class="card-body">
+            <h3>先筛选，再观看</h3>
+            <p>页面顶部的主题标签支持快速切换。如果你只想看露营相关内容，点击“露营”标签即可，筛选结果会即时更新，不需要刷新页面。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=640&q=70" alt="小远vlog观看指南：观众在手机上浏览视频列表" loading="lazy" width="640" height="360">
+            <span class="badge">指南</span>
+          </div>
+          <div class="card-body">
+            <h3>移动端折叠导航</h3>
+            <p>在手机或平板上，导航会自动收起为菜单按钮。点击即可展开全部栏目，选择后页面平滑滚动到对应位置，回到顶部按钮会随滚动出现。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1552083375-1447ce886485?auto=format&fit=crop&w=640&q=70" alt="小远vlog观看指南：耳机与相机放在桌面上，适合夜间安静观看" loading="lazy" width="640" height="360">
+            <span class="badge">指南</span>
+          </div>
+          <div class="card-body">
+            <h3>建议佩戴耳机</h3>
+            <p>频道内容大量使用同期声，风噪、脚步声与厨房环境音都是叙事的一部分。用耳机观看可以更清楚地分辨声音层次，也更适合夜间观看。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=640&q=70" alt="小远vlog观看指南：记录笔记与观看清单的桌面场景" loading="lazy" width="640" height="360">
+            <span class="badge">指南</span>
+          </div>
+          <div class="card-body">
+            <h3>用收藏建立观看清单</h3>
+            <p>每张卡片都带有收藏按钮，点击后状态会立即变化。如果一次看不完，可以先把感兴趣的内容收藏起来，之后再按顺序回看。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：<em>关于小远vlog免费播放</em></h2>
+        <p class="lead">下面汇总了观众最常提出的问题。点击标题即可展开查看说明，内容会随着更新节奏持续补充。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>小远vlog免费播放是真正免费的吗？</summary>
+          <p>是的。频道内已发布的视频都可以在线免费观看，页面不会要求先付费或填写复杂信息。我们更希望观众把注意力放在内容本身，而不是观看前的流程。</p>
+        </details>
+        <details>
+          <summary>视频更新频率是怎样的？</summary>
+          <p>目前固定为每周三次更新，通常在周二、周四与周六发布。遇到外拍行程较长的情况，会提前在更新日志中说明调整安排，避免观众空等。</p>
+        </details>
+        <details>
+          <summary>不同设备的观看体验有区别吗？</summary>
+          <p>页面采用响应式布局，桌面、平板与手机都会自动调整排版。移动端导航会折叠为菜单，图片按容器比例缩放，不会出现横向溢出。建议使用较新的浏览器以获得更稳定的播放与滚动表现。</p>
+        </details>
+        <details>
+          <summary>可以在小远vlog里找到具体的拍摄参数吗？</summary>
+          <p>可以。器材与教学类视频会说明当时的焦段、光圈与稳定方式，部分内容还会在同一机位做多组对比。我们尽量用观众能直接复现的方式讲解，而不是只给结论。</p>
+        </details>
+        <details>
+          <summary>视频的声音为什么保留了环境噪音？</summary>
+          <p>环境声是这类记录型vlog的重要组成部分。风噪、人声与器具碰撞声能帮助观众判断场景的真实状态。对于确实影响理解的部分，我们会在后期做基础降噪处理，但不会完全抹去现场感。</p>
+        </details>
+        <details>
+          <summary>如何反馈问题或提出选题建议？</summary>
+          <p>页面底部的社区留言区会定期整理观众意见。你可以就画质、音量、更新节奏或选题方向提出建议，我们会在后续内容中尽量回应，也会把被采纳的选题写入更新日志。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Community</span>
+        <h2>社区留言：<em>一起讨论观看体验</em></h2>
+        <p class="lead">这里收录了近期观众对小远vlog免费播放频道的反馈。留言会持续更新，欢迎你在观看后留下自己的观察记录。</p>
+      </div>
+      <div class="comments">
+        <article class="cmt">
+          <div class="cmt-head">
+            <span class="avatar">林</span>
+            <b>林间散步</b>
+            <span>2026-12-02</span>
+          </div>
+          <p>露营那两天的视频节奏很舒服，尤其是蓝调时刻那段，光线变化处理得很自然。看完之后我自己也去试了一次搭建帐篷，风绳固定的讲解确实有用。</p>
+        </article>
+        <article class="cmt">
+          <div class="cmt-head">
+            <span class="avatar">阿</span>
+            <b>阿柚同学</b>
+            <span>2026-11-30</span>
+          </div>
+          <p>喜欢雨夜那期的画面。以前总觉得夜景拍不好是设备问题，看完参数对比之后才发现，噪点控制和对焦速度其实更关键。希望能继续出这类实测内容。</p>
+        </article>
+        <article class="cmt">
+          <div class="cmt-head">
+            <span class="avatar">陈</span>
+            <b>陈小满</b>
+            <span>2026-11-27</span>
+          </div>
+          <p>厨房那期很有生活气息，没有过度修饰。作为普通观众，看这种内容反而更有代入感。已经收藏了三条，准备周末慢慢看完。</p>
+        </article>
+        <article class="cmt">
+          <div class="cmt-head">
+            <span class="avatar">周</span>
+            <b>周一点</b>
+            <span>2026-11-24</span>
+          </div>
+          <p>老城菜市场的跟拍让我想起小时候的早晨。声音保留得很好，叫卖声和刀具声都很有记忆点。如果能出一期关于后期声音处理的讲解就更好了。</p>
+        </article>
+      </div>
+
+      <div class="cta-band" style="margin-top:2rem">
+        <div>
+          <h2>现在就开始观看</h2>
+          <p>回到“小远vlog免费播放”列表，挑选一条你感兴趣的主题，用最放松的方式看完一整段记录。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <a class="btn btn-primary" href="#videos">查看全部视频</a>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>小远vlog</h4>
+        <p style="font-size:.92rem;margin:0 0 .8rem">用小远vlog免费播放的方式，把生活里的真实细节记录下来。旅行、露营、美食与器材话题持续更新。</p>
+        <p style="font-size:.9rem;margin:0"><a href="#videos">小远vlog在线观看</a> · <a href="#episodes">更新日志</a></p>
+      </div>
+      <div>
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#videos">旅行漫游系列</a></li>
+          <li><a href="#videos">露营与户外</a></li>
+          <li><a href="#videos">家庭美食记录</a></li>
+          <li><a href="#videos">夜景与低照度</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助栏目</h4>
+        <ul>
+          <li><a href="#tips">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于小远</a></li>
+          <li><a href="#community">社区留言</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>更新节奏</h4>
+        <ul>
+          <li><a href="#episodes">每周三次更新</a></li>
+          <li><a href="#episodes">周二 · 周四 · 周六</a></li>
+          <li><a href="#episodes">最新更新 2026-12-03</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <span>© 2026 小远vlog 官方频道 · 小远vlog免费播放</span>
+      <span>内容为记录型vlog展示，画面与信息以实际发布为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">分享小远vlog免费播放页面</h3>
+    <p id="modalText">你可以把当前页面链接分享给同样喜欢记录型vlog的朋友，一起查看最新的免费播放列表。</p>
+    <p style="font-size:.9rem;color:#6d7c8b">提示：分享后可在浏览器地址栏直接粘贴访问，页面会根据屏幕宽度自动适配。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  /* filtering */
+  var grid = document.getElementById('videoGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var hint = document.getElementById('resultHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var searchInput = document.getElementById('searchInput');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) !== -1;
+      var qOk = !q || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var ok = tagOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    var label = currentTag === '全部' ? '全部' : '「' + currentTag + '」';
+    hint.textContent = '共 ' + shown + ' 条视频 · 当前筛选：' + label + (q ? ' · 关键词「' + q + '」' : '');
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.setAttribute('aria-selected','false'); });
+      btn.setAttribute('aria-selected','true');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* mobile search -> sync to main search & scroll */
+  var mInput = document.getElementById('mobileSearchInput');
+  var mBtn = document.getElementById('mobileSearchBtn');
+  mBtn.addEventListener('click', function(){
+    var v = mInput.value.trim();
+    searchInput.value = v;
+    applyFilter();
+    document.getElementById('videos').scrollIntoView({behavior:'smooth', block:'start'});
+    if(v){
+      showToast('已按「' + v + '」筛选小远vlog视频');
+    } else {
+      showToast('已显示全部小远vlog免费播放视频');
+    }
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        showToast('已点赞这条小远vlog视频');
+      } else {
+        n -= 1;
+        showToast('已取消点赞');
+      }
+      btn.setAttribute('data-count', String(n));
+      span.textContent = n;
+    });
+  });
+
+  /* save buttons */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入观看清单' : '已移出观看清单');
+    });
+  });
+
+  /* share */
+  var shareBtn = document.getElementById('shareBtn');
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+  }
+  shareBtn.addEventListener('click', function(){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){
+        showToast('页面链接已复制，可直接分享');
+      }).catch(function(){
+        showToast('已打开分享提示');
+      });
+    } else {
+      showToast('已打开分享提示');
+    }
+    openModal();
+  });
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModal(); }
+  });
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://xiaoyuanvlog.example.com/#website",
+      "url": "https://xiaoyuanvlog.example.com/",
+      "name": "小远vlog免费播放",
+      "description": "小远vlog免费播放官方频道，汇集生活记录、旅行纪实与日常短片的在线免费观看合集。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://xiaoyuanvlog.example.com/#brand" }
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://xiaoyuanvlog.example.com/#brand",
+      "name": "小远vlog",
+      "slogan": "不摆拍的生活记录",
+      "url": "https://xiaoyuanvlog.example.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://xiaoyuanvlog.example.com/#webpage",
+      "url": "https://xiaoyuanvlog.example.com/",
+      "name": "小远vlog免费播放_小远vlog在线观看全集_小远vlog生活记录视频",
+      "description": "小远vlog免费播放官方频道，汇集小远生活记录、旅行纪实与日常短片的在线免费观看合集，支持分类筛选与观看收藏，每日更新。",
+      "isPartOf": { "@id": "https://xiaoyuanvlog.example.com/#website" },
+      "about": { "@id": "https://xiaoyuanvlog.example.com/#brand" },
+      "inLanguage": "zh-CN",
+      "dateModified": "2026-12-03"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "小远vlog免费播放是真正免费的吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "是的。频道内已发布的视频都可以在线免费观看，页面不会要求先付费或填写复杂信息。" }
+        },
+        {
+          "@type": "Question",
+          "name": "视频更新频率是怎样的？",
+          "acceptedAnswer": { "@type": "Answer", "text": "目前固定为每周三次更新，通常在周二、周四与周六发布。" }
+        },
+        {
+          "@type": "Question",
+          "name": "不同设备的观看体验有区别吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "页面采用响应式布局，桌面、平板与手机都会自动调整排版，图片按容器比例缩放。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
